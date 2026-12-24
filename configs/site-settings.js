@@ -5,77 +5,67 @@
   const CDN =
     "https://cdn.jsdelivr.net/gh/PRIYANKA-Nigam/CentralManifestPWA@master/";
 
+  const RAW =
+    "https://raw.githubusercontent.com/PRIYANKA-Nigam/CentralManifestPWA/master/";
+
   const sites = {
     "get2logics.blogspot.com": {
       siteId: "blogger-one",
       siteName: "Get2Logics",
-      manifest: CDN + "manifests/blogger-one.json",
+      manifest: RAW + "manifests/blogger-one.json",
       themeColor: "#17365D",
+      iconFolder: "personality",
       appleTouchIcon: null
     },
 
     "technologytalents.blogspot.com": {
       siteId: "blogger-two",
       siteName: "Techblogs",
-      manifest: CDN + "manifests/blogger-two.json",
+      manifest: RAW + "manifests/blogger-two.json",
       themeColor: "#17365D",
+      iconFolder: "techblogs",
       appleTouchIcon:
         CDN + "icons/techblogs/apple-touch-icon.png"
     }
   };
 
-  const hostname = window.location.hostname.toLowerCase();
+  const hostname = location.hostname.toLowerCase();
   const settings = sites[hostname];
 
   if (!settings) {
-    console.error("PWA configuration not found:", hostname);
+    console.warn("No PWA settings for:", hostname);
     return;
   }
 
-  // Expose selected site configuration.
   window.PWA_SITE_SETTINGS = settings;
 
-  // Create or update manifest link.
-  let manifestLink = document.querySelector(
-    'link[rel="manifest"]'
-  );
-
-  if (!manifestLink) {
-    manifestLink = document.createElement("link");
-    manifestLink.rel = "manifest";
-    document.head.appendChild(manifestLink);
-  }
-
-  manifestLink.href = settings.manifest;
-  manifestLink.crossOrigin = "anonymous";
-
-  // Create or update theme color.
-  let themeMeta = document.querySelector(
+  // Theme color
+  let theme = document.querySelector(
     'meta[name="theme-color"]'
   );
 
-  if (!themeMeta) {
-    themeMeta = document.createElement("meta");
-    themeMeta.name = "theme-color";
-    document.head.appendChild(themeMeta);
+  if (!theme) {
+    theme = document.createElement("meta");
+    theme.name = "theme-color";
+    document.head.appendChild(theme);
   }
 
-  themeMeta.content = settings.themeColor;
+  theme.content = settings.themeColor;
 
-  // Add Apple launcher icon when available.
+  // Apple touch icon
   if (settings.appleTouchIcon) {
-    let appleIcon = document.querySelector(
+    let apple = document.querySelector(
       'link[rel="apple-touch-icon"]'
     );
 
-    if (!appleIcon) {
-      appleIcon = document.createElement("link");
-      appleIcon.rel = "apple-touch-icon";
-      document.head.appendChild(appleIcon);
+    if (!apple) {
+      apple = document.createElement("link");
+      apple.rel = "apple-touch-icon";
+      document.head.appendChild(apple);
     }
 
-    appleIcon.href = settings.appleTouchIcon;
+    apple.href = settings.appleTouchIcon;
   }
 
-  console.log("PWA configuration loaded:", settings);
+  console.log("PWA settings loaded:", settings);
 })();
