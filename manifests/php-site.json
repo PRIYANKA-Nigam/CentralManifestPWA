@@ -4,7 +4,7 @@
   "name": "digital diction resource",
   "short_name": "digital diction resource",
   "description": "It's a digital learning site for users who want to scale their communication and also for those who want good exposure to different tech contents related to programming , app development , cloud , and wide different topics in technical domain. Included here ia an online diction with wide number of daily spoken sentences that 1 must adopt in their daily practice.",
-  "start_url": "https://digitaltechtwipsforlearners.is-great.org//?source=pwa",
+  "start_url": "https://digitaltechtwipsforlearners.is-great.org/?source=pwa",
   "scope": "https://digitaltechtwipsforlearners.is-great.org/",
   "display": "standalone",
   "orientation": "any",

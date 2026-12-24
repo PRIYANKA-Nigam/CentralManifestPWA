@@ -11,6 +11,22 @@
   "background_color": "#ffffff",
   "theme_color": "#17365D",
   "prefer_related_applications": false,
+  "screenshots": [
+  {
+    "src": "../icons/techblogs/techBlogsMobile_512.jpg",
+    "sizes": "112x250",
+    "type": "image/jpeg",
+    "form_factor": "narrow",
+    "label": "Technology Talents mobile website"
+  },
+  {
+    "src": "../icons/techblogs/techblogsDesktop_512.png",
+    "sizes": "220x112",
+    "type": "image/png",
+    "form_factor": "wide",
+    "label": "Technology Talents desktop website"
+  }
+],
   "icons": [
     {
       "src": "../icons/techblogs/icon-192x192.png",
