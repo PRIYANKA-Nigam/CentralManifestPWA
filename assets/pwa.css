@@ -1,0 +1,55 @@
+
+[data-pwa-install] {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  z-index: 999999;
+
+  padding: 13px 22px;
+
+  background: #17365D;
+  color: #ffffff;
+
+  border: none;
+  border-radius: 30px;
+
+  font-size: 15px;
+  font-weight: 600;
+
+  cursor: pointer;
+
+  box-shadow: 0 4px 14px
+    rgba(0, 0, 0, 0.25);
+}
+
+[data-pwa-install][hidden],
+[data-pwa-ios-help][hidden] {
+  display: none !important;
+}
+
+[data-pwa-ios-help] {
+  position: fixed;
+  bottom: 75px;
+  right: 15px;
+
+  max-width: 300px;
+  padding: 14px;
+
+  background: #ffffff;
+  color: #222222;
+
+  border-radius: 10px;
+  box-shadow: 0 3px 15px
+    rgba(0, 0, 0, 0.2);
+
+  z-index: 999999;
+}
+
+@media (max-width: 600px) {
+
+  [data-pwa-install] {
+    bottom: 15px;
+    right: 12px;
+  }
+
+}

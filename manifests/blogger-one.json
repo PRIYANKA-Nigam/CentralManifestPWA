@@ -1,0 +1,34 @@
+
+{
+  "id": "https://get2logics.blogspot.com",
+  "name": "Personal development",
+  "short_name": "Personal development",
+  "description": "A personal development blog covering communication skills, financial discipline, digital literacy, lifestyle balance, health awareness, and media consciousness for confident living.",
+  "start_url": "https://get2logics.blogspot.com/?source=pwa",
+  "scope": "https://get2logics.blogspot.com",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#17365D",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "../icons/personality/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/personality/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/personality/maskable-icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

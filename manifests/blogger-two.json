@@ -1,0 +1,34 @@
+
+{
+  "id": "https://technologytalents.blogspot.com",
+  "name": "Techblogs",
+  "short_name": "Techblogs",
+  "description": "This page has content related to advance tech ,AI , cloud . Here i deeply dissected how 1 technology leads to new invention and innovation . About our data security,searching and caching.  technical and technological advancement in AI and research. Sensing equipments , programmable logic and logistics , advance chip industry , research and innovation at nano scale , quantum , and advance parallel computing. ",
+  "start_url": "https://technologytalents.blogspot.com/?source=pwa",
+  "scope": "https://technologytalents.blogspot.com",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#ffffff",
+  "theme_color": "#17365D",
+  "prefer_related_applications": false,
+  "icons": [
+    {
+      "src": "../icons/techblogs/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/techblogs/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/techblogs/maskable-icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
