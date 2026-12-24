@@ -11,17 +11,14 @@
       siteName: "Get2Logics",
       manifest: CDN + "manifests/blogger-one.json",
       themeColor: "#17365D",
-
-      // Add this after the personality logo is created.
       appleTouchIcon: null
     },
 
     "technologytalents.blogspot.com": {
       siteId: "blogger-two",
-      siteName: "Technology Talents",
+      siteName: "Techblogs",
       manifest: CDN + "manifests/blogger-two.json",
       themeColor: "#17365D",
-
       appleTouchIcon:
         CDN + "icons/techblogs/apple-touch-icon.png"
     }
@@ -31,14 +28,14 @@
   const settings = sites[hostname];
 
   if (!settings) {
-    console.warn("No PWA settings found for:", hostname);
+    console.error("PWA configuration not found:", hostname);
     return;
   }
 
-  // Make the selected site's settings available to other PWA scripts.
+  // Expose selected site configuration.
   window.PWA_SITE_SETTINGS = settings;
 
-  // Add or update the manifest link.
+  // Create or update manifest link.
   let manifestLink = document.querySelector(
     'link[rel="manifest"]'
   );
@@ -52,7 +49,7 @@
   manifestLink.href = settings.manifest;
   manifestLink.crossOrigin = "anonymous";
 
-  // Add or update theme color.
+  // Create or update theme color.
   let themeMeta = document.querySelector(
     'meta[name="theme-color"]'
   );
@@ -65,7 +62,7 @@
 
   themeMeta.content = settings.themeColor;
 
-  // Add Apple touch icon only when an actual logo is available.
+  // Add Apple launcher icon when available.
   if (settings.appleTouchIcon) {
     let appleIcon = document.querySelector(
       'link[rel="apple-touch-icon"]'
@@ -80,9 +77,5 @@
     appleIcon.href = settings.appleTouchIcon;
   }
 
-  console.log(
-    "PWA settings loaded:",
-    settings.siteName,
-    settings.siteId
-  );
+  console.log("PWA configuration loaded:", settings);
 })();
