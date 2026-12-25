@@ -11,19 +11,17 @@
   "background_color": "#ffffff",
   "theme_color": "#17365D",
   "prefer_related_applications": false,
-  "screenshots": [
+"screenshots": [
   {
     "src": "../icons/personality/personality_mobile.png",
     "sizes": "720x1280",
     "type": "image/png",
-    "form_factor": "narrow",
     "label": "Get2Logics mobile website"
   },
   {
     "src": "../icons/personality/personality_desktop.png",
     "sizes": "1280x720",
     "type": "image/png",
-    "form_factor": "wide",
     "label": "Get2Logics desktop website"
   }
 ],
