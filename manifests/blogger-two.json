@@ -13,14 +13,14 @@
   "prefer_related_applications": false,
   "screenshots": [
   {
-    "src": "../icons/techblogs/techBlogsMobile_512.jpg",
+    "src": "../icons/techblogs/techblogs_mobile.png",
     "sizes": "112x250",
-    "type": "image/jpeg",
+    "type": "image/png",
     "form_factor": "narrow",
     "label": "Technology Talents mobile website"
   },
   {
-    "src": "../icons/techblogs/techblogsDesktop_512.png",
+    "src": "../icons/techblogs/techblogs_desktop.png",
     "sizes": "220x112",
     "type": "image/png",
     "form_factor": "wide",
